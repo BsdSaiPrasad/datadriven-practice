@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_vapor_8404), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Mirror Index](./practice/python/the-mirror-index) | Python | Easy | 2026-11-30 |
 | [The Only Difference](./practice/python/the-only-difference) | Python | Easy | 2026-11-30 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-11-30 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-30 |
