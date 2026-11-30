@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/modern_vapor_8404), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-30 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-11-30 |
 
 <!-- datadriven:index:end -->
