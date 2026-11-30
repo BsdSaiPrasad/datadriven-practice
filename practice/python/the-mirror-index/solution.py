@@ -5,6 +5,6 @@ def invert_dict(d: dict) -> dict:
     fin_dict[str(v)].append(k)
   for values in fin_dict.values():
     values.sort()
-  return fin_dict
+  return dict(fin_dict)
   
   
